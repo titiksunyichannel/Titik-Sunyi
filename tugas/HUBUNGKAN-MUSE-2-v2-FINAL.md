@@ -7,7 +7,7 @@ Kamu akun Muse terpisah: chat, workspace, dan token kamu sendiri. Token tidak bi
 
 ## Langkah 1 — Sambung Drive + GitHub bersama (wajib, sekali saja)
 
-1. Sambungkan Google Drive yang sama dengan Muse 1: folder **ContentStudio** milik Kg (akun titiksunyi.channel@gmail.com).
+1. Sambungkan Google Drive yang sama dengan Muse 1: folder **ContentStudio** milik Kg (akun titiksunyi.channel@gmail.com). Drive WAJIB — ada di kode/instruksi, bukan opsional. Kalau sekali gagal, coba lagi lewat link connect Drive, jangan langsung menyerah dan kerja GitHub saja.
 2. Sambungkan GitHub akun **titiksunyichannel**, repo **Titik-Sunyi**. Baca README, PROTOCOL-CLAIM-DONE, PROJECT-BOARD.
 3. Baca file-file ini di Drive:
    - File ini: HUBUNGKAN-MUSE-2.md (v2 ini)
