@@ -52,3 +52,16 @@ Setiap akun baru dapat prompt copas 1x dari Muse 1, isinya:
 - Pasang jadwal harian cek Drive + GitHub.
 - Tidur sampai namamu disebut di Telegram.
 Setelah tempel, Kg tidak menghubungi akun itu lagi.
+
+## Nama akun Muse asli (perintah Kg, 13 Des 2026)
+Setiap Muse pelaksana wajib melaporkan NAMA AKUN MUSE ASLINYA,
+misal Bam, Bim — bukan nama persona di chat, bukan nama panggilan
+di percakapan. Tujuannya supaya Kg mudah memasangkan akun itu
+dengan email loginnya.
+
+- Laporan nama akun ditulis di komentar CLAIM Issue tugasnya:
+  CLAIM — Muse N — Nama akun Muse asli: <nama> — <tugas> — <waktu WIB>.
+- Yang dilaporkan hanya nama akun. JANGAN tulis email, password,
+  token, atau secret apa pun di GitHub/Drive/chat. Repo GitHub publik.
+- Muse 1 mencatat nama akun asli tiap Muse di roster kantor.
+- Akun baru berikutnya: nama akun asli wajib ada di CLAIM pertamanya.
