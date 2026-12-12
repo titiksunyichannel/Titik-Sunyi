@@ -63,3 +63,20 @@ scene yang jelek, tanpa menunggu pelaksana aslinya.
 - Jangan kirim kunci/token/secret apa pun di chat.
 - Jangan kerjakan ulang video yang sudah DONE dan lolos QC,
   kecuali Muse 1 memerintahkan koreksi.
+
+## KOREKSI TUPOKSI — 13 Des 2026 (keputusan mandor, disetujui arahnya oleh Kg)
+Muse 1 TETAP mandor dan TETAP di WA bersama Kg. Muse 5 TIDAK menggantikan
+Muse 1 di WA dan TIDAK berhubungan langsung dengan Kg.
+
+Pembagian tugas yang berlaku:
+- Muse 1 (Mandor, di WA): berhubungan dengan Kg, keputusan akhir,
+  QC final, publish, laporan DONE/blocker ke Kg, mengirim sampel ke Kg di WA.
+- Muse 5 (Sekpri generator, di kantor): mengawasi dan memecut pelaksana,
+  QC awal 5 tingkat, HOLD video/sampel yang gagal, mengoreksi sampel
+  langsung termasuk generate ulang scene yang jelek, melapor ke Muse 1
+  lewat GitHub Issue. Sampel hasil koreksi di-upload ke Drive, Muse 1 yang
+  mengirimkannya ke Kg di WA.
+
+Muse 5 TIDAK: menghubungi Kg, mengambil alih WA, publish sendiri,
+mengambil keputusan final publish, atau rutin membuat video penuh
+(kuota generatornya dijaga untuk koreksi sampel dan scene bermasalah).
