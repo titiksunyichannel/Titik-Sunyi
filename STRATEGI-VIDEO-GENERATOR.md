@@ -27,7 +27,7 @@ pasukan Mongol menyeberang sungai beku — scene yang tidak mungkin difilmkan fo
 8. **Catat di QC:** prompt, akun Muse yang generate, tanggal, scene — bukti provenance.
 
 ## Pembagian mesin
-- Muse 1 (Mandor): rencana, storyboard, QC final, publish. Tidak generate (terblokir).
+- Muse 1 (Direktur): rencana, storyboard, QC final, publish. Tidak generate (terblokir).
 - Muse 2: long-form Mongol (sudah CLAIM).
 - Muse 3: long-form Byzantium rebuild + scene generator untuk Byzantium.
 - Muse 4+: tiap akun 1 video + scene generator videonya sendiri.

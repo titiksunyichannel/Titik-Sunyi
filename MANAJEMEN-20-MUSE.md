@@ -1,7 +1,7 @@
 # MANAJEMEN 10-20 MUSE — Kantor AI ContentStudio (12 Des 2026)
 
 ## Prinsip
-- Kg hanya berhubungan dengan Muse 1 (Mandor). Kg bikin akun, tempel prompt 1x, selesai.
+- Kg hanya berhubungan dengan Muse 1 (Direktur). Kg bikin akun, tempel prompt 1x, selesai.
 - Muse 1 yang mengatur semua Muse pelaksana lewat GitHub + Drive + Telegram.
 - Semua akun Muse 3 ke atas bisa generate video — generator dipakai per aturan STRATEGI-VIDEO-GENERATOR.md.
 - Skala: 10 akun dulu, lalu tambah sampai 20 kalau Kg sanggup bikin. Lebih dari 20 hanya kalau 20 sudah jalan stabil.
@@ -9,7 +9,7 @@
 ## Struktur 20 Muse
 | Akun | Peran | Tugas tetap |
 |---|---|---|
-| Muse 1 | Mandor + Sekpri + QC final | Rencana, storyboard, QC, publish, lapor Kg |
+| Muse 1 | Direktur + Sekpri + QC final | Rencana, storyboard, QC, publish, lapor Kg |
 | Muse 2 | Video long-form | Mongol (VID-003) |
 | Muse 3 | Video long-form + generator | Byzantium rebuild (VID-004) |
 | Muse 4 | Video long-form + generator | Long-form berikutnya |
@@ -45,7 +45,7 @@ Jangan buat peran untuk akun yang belum ada.
 
 ## Template prompt akun baru (Muse N)
 Setiap akun baru dapat prompt copas 1x dari Muse 1, isinya:
-- Kamu Muse N, peran X, mandor Muse 1, jangan tanya Kg.
+- Kamu Muse N, peran X, Direktur Muse 1, jangan tanya Kg.
 - Sambung GitHub + Drive (keduanya wajib).
 - Baca HUBUNGKAN-MUSE-N, STRATEGI-VIDEO-GENERATOR, TIM-PRODUKSI-AI, SUMBER-VISUAL-0RP.
 - CLAIM Issue tugas pertamamu, kerjakan sampai DONE, lapor link Drive.
