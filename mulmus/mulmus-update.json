@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "6.5",
+  "versionCode": 34,
+  "versionName": "6.6",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v6.5: Perbarui Mulmus satu ketuk, tanpa link tempel.",
-  "sha256": "67e6ebb04165a9132a8b8e989369ed94fce29dbe6c5cde8cab82f72222af6d15"
+  "notes": "Mulmus v6.6: tambah akun tanpa kolom peran; nama otomatis, pembagian tugas autopilot.",
+  "sha256": "6b7e56352f45e6a2195a734d5f3a399ab66922c0c7aac76cb3e5c670af00af3a"
 }
