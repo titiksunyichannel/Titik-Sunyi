@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "6.7",
+  "versionCode": 36,
+  "versionName": "6.8",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v6.7: token bersih dari teks chat; akun belum terbaca diperiksa bergiliran realtime.",
-  "sha256": "f05882773fee18f4c2550b398ecb7c5699fc9f9196a8b2d18dc0b3dd6c97bb21"
+  "notes": "Mulmus v6.8: tambah akun langsung tanpa dialog email manual.",
+  "sha256": "a6297632508ef23d2b13b8aa8a1732d97c90cc4bede5d94ebdc5031bc848e540"
 }
