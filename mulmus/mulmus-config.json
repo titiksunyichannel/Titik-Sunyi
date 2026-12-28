@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "networkTargets": ["Muse 1"],
+  "redeemNewAccount": true,
+  "redeemPriority": [
+    {"label": "prioritas-direktur", "tail": ""}
+  ],
+  "notes": "Prioritas Direktur untuk akun baru. Tanpa secret/kode: redeemPriority hanya label/ekor berkedok kode di brankas Mulmus. Bila tidak cocok, aplikasi memakai kode belum dipakai tertua."
+}
