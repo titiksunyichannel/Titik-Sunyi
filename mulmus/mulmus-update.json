@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "7.4",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.4: tanpa tab Chat/Telegram, navigasi Beranda + Menu, ketuk nama Muse untuk chat. Checklist simbol dan antre email tetap.",
-  "sha256": "526640160688ab408b5a3eecfc52e87acb2ace2cd99e059ebea1db42c4f02def"
+  "notes": "Mulmus v7.5: Tambah akun satu pintu — satu kotak tempel email + Mulai, akun baru muncul di daftar sesudah beres, menu tinggal 5.",
+  "sha256": "a9c0ac44ecb82253d7adfb91a816b6ef42463e53d97daca0bff6b27de71ddc28",
+  "versionCode": 43,
+  "versionName": "7.5"
 }
