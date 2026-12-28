@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "7.1",
+  "versionCode": 40,
+  "versionName": "7.2",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.1: permukaan tanpa token, Network/Redeem autopilot ke Muse 1.",
-  "sha256": "1a0624e1758eaa86150c79533d4a4595964f3c0a4150c7b6bca5b483dba02371"
+  "notes": "Mulmus v7.2: daftar nama Muse saja, menu dipangkas, tanpa pemeriksaan token berkala.",
+  "sha256": "ef0b8f5fa5f8c82a5c54bcb11f3d173da3dc43c8eb029eb40484a91915707d4a"
 }
