@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "7.3",
+  "versionCode": 42,
+  "versionName": "7.4",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.3: checklist simbol tangan/network/redeem/video, redeem merata berbobot video, antre akun dari daftar email + brankas email lokal.",
-  "sha256": "a7a1f21d026e7d288ece72e6cf1e57908a9d6534a447f051567db241902bab61"
+  "notes": "Mulmus v7.4: tanpa tab Chat/Telegram, navigasi Beranda + Menu, ketuk nama Muse untuk chat. Checklist simbol dan antre email tetap.",
+  "sha256": "526640160688ab408b5a3eecfc52e87acb2ace2cd99e059ebea1db42c4f02def"
 }
