@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "8.1",
+  "versionCode": 50,
+  "versionName": "8.2",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.1: ketuk header kelompok 10/100 membuka dan menutup langsung berulang kali tanpa layar melompat, pil Buka/Tutup jelas. Pengaman sesi: akun yang sudah masuk dijaga tidak logout sendiri, sesi tersimpan di profil WebView Mulmus sendiri sehingga menghapus Gmail dari HP dan update aplikasi tidak menghapus sesi, cadangan metadata slot untuk pemulihan store korup tanpa menghapus profil. Bila Muse meminta verifikasi ulang, email akun itu tetap diperlukan.",
-  "sha256": "6ca0b48374e6c7465bd43d7096f876085af32544c0b16938726d16caf102d3a3",
+  "notes": "Mulmus v8.2: perbaikan Beranda kosong hitam dan daftar akun lenyap. Keadaan lipatan lama dinetralkan sekali saat update sehingga kelompok pertama terbuka dan header selalu tampil, render daftar yang gagal jatuh ke daftar biasa semua akun, posisi scroll lama di-clamp ke konten sekarang, daftar akun yang tertimpa kosong diselamatkan dari cadangan tanpa menyentuh sesi/profil, save lama tidak menimpa akun yang lebih baru, dan akun yang sengaja dihapus tetap terhapus. Buka/tutup kelompok 10/100 tetap jelas berulang, sesi akun yang sudah masuk tidak hilang kena update.",
+  "sha256": "c751eb559c5ac52dbebe58830754103b03b43a966930f01a5724b1e61d0dd863",
   "sizeBytes": 5025856
 }
