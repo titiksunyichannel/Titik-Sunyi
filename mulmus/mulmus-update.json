@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "7.9",
+  "versionCode": 48,
+  "versionName": "8.0",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.9: semua Muse tampil di daftar termasuk Muse 11+ dan bisa discrol sampai terakhir; baris lebih rapat, hanya simbol checklist Kg/Network/Redeem/Video.",
-  "sha256": "27ab8dd799dda294aa74af3eef20ba8e0d892348bfb8660154972b8809a9e71d"
+  "notes": "Mulmus v8.0: empat simbol checklist tiap Muse dibuang; daftar hanya avatar + nama Muse, rapat. Daftar dilipat per kelompok 10 akun (per 100 bila lebih dari 100), header kelompok diketuk buka/tutup, penanda menunggu Kg tetap kelihatan di header.",
+  "sha256": "cf3f451e80dc3462d60d693b0f39c8f74cbf043fb86bb1ae24d1eb4581fc497c"
 }
