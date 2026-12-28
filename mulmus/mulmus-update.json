@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "7.6",
+  "versionCode": 45,
+  "versionName": "7.7",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.6: status network/redeem beres centang tanpa popup ulang, banner/tangan hanya yang perlu Kg, label Kg/Network/Redeem/Video, ketuk baris membuka akunnya sendiri.",
-  "sha256": "efe832c032b740f5f5901e148b2ad5f345cc76365d729cfdc3c7df2f2a356c5a"
+  "notes": "Mulmus v7.7: perbaikan audit dialog antrean, composer, redeem/login, popup, baris akun, update, Store, gerbang email/wizard, dan kode Gmail.",
+  "sha256": "e69b271606714f24c5df7f8d80ea853b4ca421435b24cb897908b462e92d3031"
 }
