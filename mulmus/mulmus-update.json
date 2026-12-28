@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "6.9",
+  "versionCode": 38,
+  "versionName": "7.0",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v6.9: siapkan akun baru, auto Network dan Redeem pilihan Kg.",
-  "sha256": "ff68605530de608270874b951db8d2f2043af93efc3c9eb585a8475838125f89"
+  "notes": "Mulmus v7.0: kode Gmail dipulihkan, wizard Network/Redeem satu langkah, Beranda tanpa chip ringkasan.",
+  "sha256": "2924d137e3a36e2f204a094ff82586b46f9a2becde117574bab04f12d8f901be"
 }
