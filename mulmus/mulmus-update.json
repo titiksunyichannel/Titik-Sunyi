@@ -1,7 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "8.0",
+  "versionCode": 49,
+  "versionName": "8.1",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.0: empat simbol checklist tiap Muse dibuang; daftar hanya avatar + nama Muse, rapat. Daftar dilipat per kelompok 10 akun (per 100 bila lebih dari 100), header kelompok diketuk buka/tutup, penanda menunggu Kg tetap kelihatan di header.",
-  "sha256": "cf3f451e80dc3462d60d693b0f39c8f74cbf043fb86bb1ae24d1eb4581fc497c"
+  "notes": "Mulmus v8.1: ketuk header kelompok 10/100 membuka dan menutup langsung berulang kali tanpa layar melompat, pil Buka/Tutup jelas. Pengaman sesi: akun yang sudah masuk dijaga tidak logout sendiri, sesi tersimpan di profil WebView Mulmus sendiri sehingga menghapus Gmail dari HP dan update aplikasi tidak menghapus sesi, cadangan metadata slot untuk pemulihan store korup tanpa menghapus profil. Bila Muse meminta verifikasi ulang, email akun itu tetap diperlukan.",
+  "sha256": "6ca0b48374e6c7465bd43d7096f876085af32544c0b16938726d16caf102d3a3",
+  "sizeBytes": 5025856
 }
