@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "7.7",
+  "versionCode": 46,
+  "versionName": "7.8",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.7: perbaikan audit dialog antrean, composer, redeem/login, popup, baris akun, update, Store, gerbang email/wizard, dan kode Gmail.",
-  "sha256": "e69b271606714f24c5df7f8d80ea853b4ca421435b24cb897908b462e92d3031"
+  "notes": "Mulmus v7.8: tempat semua Muse berkumpul + tambah akun satu pintu. Email terisi langsung ke kolom daftar, kode Gmail otomatis; Network/Redeem/cek video antre dibantu, Kg menekan tombol Muse-nya.",
+  "sha256": "0854156e8584b7f9ea7cafba9a8cb5ca48d2170b90231fdd072f02fda4159f64"
 }
