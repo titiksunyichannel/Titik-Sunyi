@@ -1,7 +1,7 @@
 {
+  "versionCode": 44,
+  "versionName": "7.6",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v7.5: Tambah akun satu pintu — satu kotak tempel email + Mulai, akun baru muncul di daftar sesudah beres, menu tinggal 5.",
-  "sha256": "a9c0ac44ecb82253d7adfb91a816b6ef42463e53d97daca0bff6b27de71ddc28",
-  "versionCode": 43,
-  "versionName": "7.5"
+  "notes": "Mulmus v7.6: status network/redeem beres centang tanpa popup ulang, banner/tangan hanya yang perlu Kg, label Kg/Network/Redeem/Video, ketuk baris membuka akunnya sendiri.",
+  "sha256": "efe832c032b740f5f5901e148b2ad5f345cc76365d729cfdc3c7df2f2a356c5a"
 }
