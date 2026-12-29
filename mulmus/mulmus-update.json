@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "8.8",
+  "versionCode": 57,
+  "versionName": "8.9",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.8: Muse 1 paling atas terpisah, tidak ikut minimize. Kelompok mulai Muse 2-10, lalu 11-20, 21-30 dan seterusnya; ratusan akun berkelompok besar Muse 2-100, 101-200 dan seterusnya, header Buka/Tutup selalu tampil. Loading akun dipercepat dan terukur: waktu ketuk sampai halaman siap tampil di header akun, Muse 1 + dua akun terakhir dipertahankan hangat, kerja latar ditunda selama loading. Izin mikrofon/kamera/file tetap jalan. Sesi aman: update ini tidak menyentuh cookie/profil/sesi akun.",
-  "sha256": "853c5340dd5fa7e94a104997b7fc4e851aaa4b7b8700e737953ac97f6c290bf8",
+  "notes": "Mulmus v8.9: indikator tangan kuning menunggu Kg yang nyangkut (mis. Muse 11 padahal sudah beres) hilang otomatis. Status login/verifikasi, Network, Redeem, dan video disinkronkan dari satu sumber: bukti beres dari mana pun membersihkan tahap daftar lama, tanda gagal lama, dan antrean basi di banner, daftar, dan layar antrean tanpa Kg mengetuk apa pun. Hitungan menunggu hanya yang benar-benar menunggu ketukan sekarang. Muse 1 tetap terpisah paling atas, kelompok 2-10 seterusnya, loading terukur, izin mikrofon/kamera/file tetap. Sesi aman: update tidak menyentuh cookie/profil/sesi.",
+  "sha256": "0ce2802c97889b901ec5a557acb9084c7cf78618ae478f0056c7ee82f5ddc114",
   "sizeBytes": 5038144
 }
