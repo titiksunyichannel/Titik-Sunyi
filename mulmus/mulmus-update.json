@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "8.3",
+  "versionCode": 52,
+  "versionName": "8.4",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.3: perbaikan minimize kelompok 1-10 yang membuat daftar hilang dan Beranda kosong. Sesudah badan kelompok menyusut, posisi scroll di-clamp ke ujung konten sekarang dan header kelompok dikembalikan ke pandangan seketika, header wajib tetap tampil dengan tombol Buka besar jelas, minimize hanya menyembunyikan badan kelompok tidak pernah header atau seluruh daftar, maximize mengembalikan baris berulang kali. Keadaan terlipat pilihan Kg dipertahankan sesudah update dan tutup-buka aplikasi, sesi akun yang sudah masuk tidak hilang.",
-  "sha256": "e177b94bee8c2a3200c4787af8df644577c9a24c15c550eb0679025966dfe811",
-  "sizeBytes": 5025856
+  "notes": "Mulmus v8.4: perbaikan Beranda kosong sesudah update. Daftar akun selalu tampil dengan penanda versi v8.4 dan jumlah akun di Beranda, lipatan lama dinetralkan sekali dan kelompok pertama dibuka bila semua terlipat, header Buka/Tutup besar selalu tampil, exception render jatuh ke daftar cadangan nama akun dengan penyebabnya tampil kecil untuk di-screenshot, aplikasi selalu dibuka di Beranda dan Beranda digambar ulang saat kembali. Sesi akun yang sudah masuk tidak disentuh dan tidak hilang kena update.",
+  "sha256": "11e6cca9ebca5e99ceb63fe88cee9321cd309af43d111a63564ad0cfe82cdf07",
+  "sizeBytes": 5029952
 }
