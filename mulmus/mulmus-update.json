@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "8.4",
+  "versionCode": 53,
+  "versionName": "8.5",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.4: perbaikan Beranda kosong sesudah update. Daftar akun selalu tampil dengan penanda versi v8.4 dan jumlah akun di Beranda, lipatan lama dinetralkan sekali dan kelompok pertama dibuka bila semua terlipat, header Buka/Tutup besar selalu tampil, exception render jatuh ke daftar cadangan nama akun dengan penyebabnya tampil kecil untuk di-screenshot, aplikasi selalu dibuka di Beranda dan Beranda digambar ulang saat kembali. Sesi akun yang sudah masuk tidak disentuh dan tidak hilang kena update.",
-  "sha256": "11e6cca9ebca5e99ceb63fe88cee9321cd309af43d111a63564ad0cfe82cdf07",
+  "notes": "Mulmus v8.5: loading masuk akun dipercepat tanpa mengorbankan sesi. WebView Gmail/probe dibuat hanya saat dibutuhkan, dua slot terakhir dipertahankan hangat supaya membuka lagi akun yang sama tidak memuat ulang muse.ai, probe kode berhenti di halaman chat stabil, pemeriksa token latar ditunda supaya tidak bersaing dengan loading, flush cookie ratusan profil di latar, dan badan kelompok terlipat dibangun saat dibuka supaya daftar ratusan akun tetap ringan. Popup/dialog/toast email dibuang: autofill email berjalan diam di latar, kegagalan cukup status persis di banner dan email tidak terbakar. Sesi akun yang sudah masuk prioritas mutlak: tidak ada cookie/profil/cache sesi yang dihapus demi kecepatan, email boleh dihapus dari perangkat saja dan sesi tetap awet.",
+  "sha256": "33c27283237241f1a273d2abda76cd33ce6cf082d16c44a31fa579514ed86bf1",
   "sizeBytes": 5029952
 }
