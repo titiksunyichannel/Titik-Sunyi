@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "8.6",
+  "versionCode": 55,
+  "versionName": "8.7",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.6: antrean akun massal satu layar. Tempel email sekali (ratusan bisa), tekan Mulai satu tombol: email antre terenkripsi, slot dibuat hanya saat giliran tiba dan gerbang kesiapan lolos, email + kode Gmail terisi diam di latar tanpa popup, lalu uji video, Network ke Muse 1, dan Redeem antre merata. Status tiap email terlihat di layar yang sama (menunggu, berjalan, menunggu ketukan Kg, beres, gagal + penyebab persis) dilipat per 50, lengkap dengan waktu per akun, total antrean, rata-rata nyata, dan perkiraan sisa. Gagal satu, antrean berhenti di akun itu dan email berikutnya tidak dipakai sampai penyebab beres lalu Coba lagi. Ketukan Kg hanya yang wajib di Muse: daftar/lanjut, setuju koneksi, Redeem, kirim uji video. Sesi nomor satu: tidak ada cookie/profil/cache sesi yang dihapus demi antrean.",
-  "sha256": "2172554e64d2db09214774acab351e3f47846b1f9ba8d47cc2a229d8fae6167e",
-  "sizeBytes": 5034048
+  "notes": "Mulmus v8.7: voice note, kamera, dan file di dalam akun Muse bisa jalan. Izin mikrofon/kamera Android diminta saat Kg menekan voice note atau kamera di muse.ai, lalu diteruskan ke WebView hanya untuk muse.ai; situs lain ditolak. File/foto/video lewat pemilih file Android dengan pilihan kamera foto/video, tanpa izin penyimpanan, batal tidak macet. Status izin terlihat di Pengaturan > Izin mikrofon, kamera & file, lengkap tombol buka pengaturan aplikasi Android bila izin pernah ditolak. Sesi aman: izin ini tidak menyentuh cookie/profil/sesi akun.",
+  "sha256": "e6e4fcbcfb0ae2871134b01c7a0e0a60f7d5aff72e67f1d02de4991e0f27a524",
+  "sizeBytes": 5038144
 }
