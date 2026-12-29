@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "8.5",
+  "versionCode": 54,
+  "versionName": "8.6",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.5: loading masuk akun dipercepat tanpa mengorbankan sesi. WebView Gmail/probe dibuat hanya saat dibutuhkan, dua slot terakhir dipertahankan hangat supaya membuka lagi akun yang sama tidak memuat ulang muse.ai, probe kode berhenti di halaman chat stabil, pemeriksa token latar ditunda supaya tidak bersaing dengan loading, flush cookie ratusan profil di latar, dan badan kelompok terlipat dibangun saat dibuka supaya daftar ratusan akun tetap ringan. Popup/dialog/toast email dibuang: autofill email berjalan diam di latar, kegagalan cukup status persis di banner dan email tidak terbakar. Sesi akun yang sudah masuk prioritas mutlak: tidak ada cookie/profil/cache sesi yang dihapus demi kecepatan, email boleh dihapus dari perangkat saja dan sesi tetap awet.",
-  "sha256": "33c27283237241f1a273d2abda76cd33ce6cf082d16c44a31fa579514ed86bf1",
-  "sizeBytes": 5029952
+  "notes": "Mulmus v8.6: antrean akun massal satu layar. Tempel email sekali (ratusan bisa), tekan Mulai satu tombol: email antre terenkripsi, slot dibuat hanya saat giliran tiba dan gerbang kesiapan lolos, email + kode Gmail terisi diam di latar tanpa popup, lalu uji video, Network ke Muse 1, dan Redeem antre merata. Status tiap email terlihat di layar yang sama (menunggu, berjalan, menunggu ketukan Kg, beres, gagal + penyebab persis) dilipat per 50, lengkap dengan waktu per akun, total antrean, rata-rata nyata, dan perkiraan sisa. Gagal satu, antrean berhenti di akun itu dan email berikutnya tidak dipakai sampai penyebab beres lalu Coba lagi. Ketukan Kg hanya yang wajib di Muse: daftar/lanjut, setuju koneksi, Redeem, kirim uji video. Sesi nomor satu: tidak ada cookie/profil/cache sesi yang dihapus demi antrean.",
+  "sha256": "2172554e64d2db09214774acab351e3f47846b1f9ba8d47cc2a229d8fae6167e",
+  "sizeBytes": 5034048
 }
