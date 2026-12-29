@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "8.7",
+  "versionCode": 56,
+  "versionName": "8.8",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v8.7: voice note, kamera, dan file di dalam akun Muse bisa jalan. Izin mikrofon/kamera Android diminta saat Kg menekan voice note atau kamera di muse.ai, lalu diteruskan ke WebView hanya untuk muse.ai; situs lain ditolak. File/foto/video lewat pemilih file Android dengan pilihan kamera foto/video, tanpa izin penyimpanan, batal tidak macet. Status izin terlihat di Pengaturan > Izin mikrofon, kamera & file, lengkap tombol buka pengaturan aplikasi Android bila izin pernah ditolak. Sesi aman: izin ini tidak menyentuh cookie/profil/sesi akun.",
-  "sha256": "e6e4fcbcfb0ae2871134b01c7a0e0a60f7d5aff72e67f1d02de4991e0f27a524",
+  "notes": "Mulmus v8.8: Muse 1 paling atas terpisah, tidak ikut minimize. Kelompok mulai Muse 2-10, lalu 11-20, 21-30 dan seterusnya; ratusan akun berkelompok besar Muse 2-100, 101-200 dan seterusnya, header Buka/Tutup selalu tampil. Loading akun dipercepat dan terukur: waktu ketuk sampai halaman siap tampil di header akun, Muse 1 + dua akun terakhir dipertahankan hangat, kerja latar ditunda selama loading. Izin mikrofon/kamera/file tetap jalan. Sesi aman: update ini tidak menyentuh cookie/profil/sesi akun.",
+  "sha256": "853c5340dd5fa7e94a104997b7fc4e851aaa4b7b8700e737953ac97f6c290bf8",
   "sizeBytes": 5038144
 }
