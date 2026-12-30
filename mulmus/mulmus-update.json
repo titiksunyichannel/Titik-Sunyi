@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "9.0",
+  "versionCode": 59,
+  "versionName": "9.1",
   "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmus/Mulmus.apk",
-  "notes": "Mulmus v9.0: VPN WireGuard cadangan pilihan Kg sendiri. Impor file config .conf lewat pemilih file, divalidasi lalu disimpan terenkripsi Android Keystore, isi config tidak ditampilkan dan tidak dicatat di log, hapus kapan saja. Auto-connect saat Mulmus dibuka hanya bila Kg menyalakan saklarnya dan config sudah terimpor; sambung ulang otomatis bertahap 5-60 detik dan saat jaringan berganti. Izin VPN Android diminta sekali lewat dialog sistem. Selama VPN aplikasi lain aktif di HP, Mulmus adaptif mengikutinya dan VPN bawaan tidak mengambil alih. VPN tidak menjamin akun bisa generate video. Sesi akun tidak disentuh.",
-  "sha256": "b638ecd39ecc422e2104ef95af17bdf1b171dca09fa018e5890ba76e09828ab0",
-  "sizeBytes": 5042240
+  "notes": "Mulmus v9.1: WireGuard tiga jalur impor config — pindai QR kamera, pilih gambar QR galeri, impor file .conf, atau tempel teks. Semuanya divalidasi sama lengkap, disimpan terenkripsi Android Keystore, isi config tidak ditampilkan dan tidak dicatat di log, hapus kapan saja. Aktivasi: saklar sambung otomatis (bawaan mati, hanya menyala atas pilihan Kg), hubungkan/putuskan manual, status dan penyebab terputus tampil persis, izin VPN Android sekali lewat dialog sistem, sambung ulang bertahap 5-60 detik dan saat jaringan berganti. Selama VPN aplikasi lain aktif di HP, Mulmus adaptif mengikutinya dan VPN bawaan tidak mengambil alih. VPN tidak menjamin akun bisa generate video. Sesi akun tidak disentuh.",
+  "sha256": "e313ee4468b432ac03475b6c112534cc8a4c271ebe04d0090c8a1e7b80871ed8",
+  "sizeBytes": 5308480
 }
