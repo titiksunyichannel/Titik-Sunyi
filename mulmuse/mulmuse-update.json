@@ -1,1 +1,8 @@
-{"apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmuse/Mulmuse.apk", "notes": "Mulmuse v1.0: aplikasi baru spesifikasi Mulmus tanpa akses notifikasi/OTP listener, tanpa izin pasang paket, kode verifikasi salin-tempel clipboard. Daftar akun unlimited berkelompok, slot WebView terpisah, Tambah akun/antrean, Network/Redeem antre dibantu, WireGuard QR/file/teks + VPN eksternal adaptif, mode aman startup, notifikasi update berkala. Tanpa simbol tangan menunggu; banner hanya tindakan nyata berlabel tahap. VPN tidak menjamin generate video.", "sha256": "bbe91809a52cb9c662528a0b37662c9a63106b14c6318a4d1003d94679510498", "sizeBytes": 5271418, "versionCode": 1, "versionName": "1.0"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmuse/Mulmuse.apk",
+  "notes": "Mulmuse v1.1: satu layar Siapkan akun (Login/daftar, Network ke Muse 1 dua tombol akun baru lalu Muse 1 tinjau, Redeem dua slot sumber token fleksibel lalu tujuan dengan token hanya clipboard Kg, Uji generate video, Selesai), status Belum/Jalan/Beres/Gagal + sebab persis, satu akun berjalan berikutnya menunggu, Network manual akun lain opsional, Beranda bersih avatar+nama dengan penanda tahap, tema ikut sistem dan WebView Muse gelap kontras/terang tetap terang. Tanpa akses notifikasi/izin sensitif, kode manual clipboard, notif update, mode aman.",
+  "sha256": "1e821f418e96f0787c2a1cadfbb7cbc0e9e90a4eebddfc265627f6516ebe709e",
+  "sizeBytes": 5275514,
+  "versionCode": 2,
+  "versionName": "1.1"
+}
