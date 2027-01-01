@@ -1,8 +1,1 @@
-{
-  "apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmuse/Mulmuse.apk",
-  "notes": "Mulmuse v1.2: kartu Kesiapan akun baru paling atas di Tambah akun (VPN eksternal, WireGuard internal mati, negara/kota IP dari dalam Mulmuse + umur cek, Periksa lokasi sekarang dua sumber ipapi.co + Cloudflare loc= harus cocok, org/ISP terbaca, DNS/Private DNS/IPv6 terbaca, zona waktu/bahasa HP info saja, target negara tersimpan Ikuti VPN aktif/Amerika Serikat/Jepang/Singapura/Belanda/Jerman/Inggris, SIAP/BELUM SIAP + sebab persis). Gerbang keras Mulai dan Tanpa-email/slot kosong: belum siap email tidak diantre/dibakar, slot tidak dibuat; Private DNS hostname ketat dan target mismatch berhenti. Panduan Proton always-on + kill switch, server sama sampai uji video, slot lama waitlist jangan dipakai lagi; kena waitlist jangan bakar email berikutnya, ganti server/kota Proton Amerika lain, periksa lokasi lagi, slot kosong baru + email belum terpakai. Tanpa janji pasti lolos waitlist/video, tanpa akses notifikasi/izin sensitif, sesi/data utuh.",
-  "sha256": "545aa0e1191f997c930c256fba02bb90654fb3d4814ef26014282ca622f43ecb",
-  "sizeBytes": 5283706,
-  "versionCode": 3,
-  "versionName": "1.2"
-}
+{"apkUrl": "https://raw.githubusercontent.com/titiksunyichannel/Titik-Sunyi/main/mulmuse/Mulmuse.apk", "notes": "Mulmuse v1.3: layar Tambah akun sederhana \u2014 kartu kesiapan informasi negara/kota VPN apa adanya + peringatan saja, tanpa gerbang negara/target/dua sumber yang memblokir Mulai/slot kosong. Salin baseline/ringkasan/inventaris pindah ke Menu. Alur Network/Redeem dan mode gelap dipertahankan.", "sha256": "88a9a8dd9e75fd3e8964c832209c90b457d337e98aaf25f676ca6d3149df2ca0", "sizeBytes": 5279610, "versionCode": 4, "versionName": "1.3"}
